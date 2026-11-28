@@ -1,0 +1,11 @@
+event_title = input("Enter event title: ")
+year = int(input("Enter year: "))
+month = int(input("Enter month: "))
+day = int(input("Enter day: "))
+
+print("FORMATTED OUTPUT")
+print("Event:", event_title)
+print("Date:", month + "/" + day + "/" + year)
+print("Year:", year)
+print("Month:", month)
+print("Day:", day)
